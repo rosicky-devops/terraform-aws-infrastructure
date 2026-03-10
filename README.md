@@ -20,6 +20,7 @@ The goal is to manage infrastructure declaratively and maintain reproducible env
 
 Terraform provisions infrastructure resources such as VPC and EC2 instances.
 
+```
 Terraform
    │
    ▼
@@ -27,8 +28,9 @@ AWS API
    │
    ▼
 VPC + EC2
-
+```
 **Repository Structure**
+```
 terraform-aws-infrastructure
 │
 ├ modules
@@ -38,7 +40,7 @@ terraform-aws-infrastructure
 ├ main.tf
 ├ variables.tf
 └ outputs.tf
-
+```
 **Deployment**
 
 **Initialize Terraform:**
@@ -53,9 +55,6 @@ terraform plan
 
 terraform apply
 
-repo
- ├ folder
- └ file
 
 **Features**
 
