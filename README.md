@@ -53,6 +53,10 @@ terraform plan
 
 terraform apply
 
+repo
+ ├ folder
+ └ file
+
 **Features**
 
 - Modular infrastructure design
