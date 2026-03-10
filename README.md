@@ -3,12 +3,16 @@
 
 Infrastructure as Code project provisioning cloud resources using Terraform.
 
+---
+
 **Overview**
 
 This project demonstrates how to provision cloud infrastructure using Terraform.
 It includes modular configurations for networking and compute resources.
 
 The goal is to manage infrastructure declaratively and maintain reproducible environments.
+
+---
 
 **Technologies**
 
